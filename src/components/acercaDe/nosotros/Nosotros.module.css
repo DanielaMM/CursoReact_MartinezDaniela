@@ -1,0 +1,68 @@
+.card {
+  width: 150px;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  box-sizing: border-box;
+}
+
+.femenino {
+  border-color: pink;
+  background-color: #ffe4ef;
+}
+
+.masculino {
+  border-color: lightblue;
+  background-color: #e1f1ff;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+.image {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #eee2d8;
+}
+
+.nombre {
+  min-height: auto;
+  margin: 0.25rem 0 0;
+  color: #2f2118;
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+
+.puesto {
+  color: #a24c2a;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.mail {
+  color: #756457;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.button {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  background: #2f2118;
+  color: #ffffff;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: #a24c2a;
+}

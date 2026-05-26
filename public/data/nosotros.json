@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laura",
+    "apellido": "Gómez",
+    "puesto": "Project Manager",
+    "sexo": "Femenino",
+    "mail": "laura.gomez@empresa.com",
+    "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Martín",
+    "apellido": "Pérez",
+    "puesto": "Desarrollador Backend",
+    "sexo": "Masculino",
+    "mail": "martin.perez@empresa.com",
+    "avatar": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Sofía",
+    "apellido": "Rodríguez",
+    "puesto": "Desarrolladora Frontend",
+    "sexo": "Femenino",
+    "mail": "sofia.rodriguez@empresa.com",
+    "avatar": "https://randomuser.me/api/portraits/women/68.jpg"
+  },
+   {
+    "id": 4,
+    "nombre": "Camila",
+    "apellido": "Martínez",
+    "puesto": "Diseñadora UX/UI",
+    "sexo": "Femenino",
+    "mail": "camila.martinez@empresa.com", 
+    "avatar": "https://randomuser.me/api/portraits/women/12.jpg"
+  }
+]

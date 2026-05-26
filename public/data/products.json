@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Remera básica blanca",
+    "category": "Remeras",
+    "description": "Remera de algodón manga corta, ideal para uso diario.",
+    "detalle": "Confeccionada en algodón suave y respirable. Tiene calce clásico, costuras reforzadas y es fácil de combinar para looks casuales.",
+    "price": 12000,
+    "stock": 25,
+    "size": ["S", "M", "L", "XL"],
+    "color": "Blanco",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Jean clásico azul",
+    "category": "Pantalones",
+    "description": "Jean azul de corte recto con tiro medio.",
+    "detalle": "Denim resistente con lavado azul clásico. Su corte recto aporta comodidad y una silueta atemporal para usar todos los días.",
+    "price": 28000,
+    "stock": 15,
+    "size": ["38", "40", "42", "44", "46"],
+    "color": "Azul",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Campera de cuero negra",
+    "category": "Camperas",
+    "description": "Campera simil cuero con cierre frontal y bolsillos laterales.",
+    "detalle": "Diseño urbano con terminación simil cuero, cierre metálico y bolsillos funcionales. Ideal para sumar abrigo y estilo.",
+    "price": 65000,
+    "stock": 8,
+    "size": ["S", "M", "L"],
+    "color": "Negro",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Vestido floral",
+    "category": "Vestidos",
+    "description": "Vestido liviano con estampado floral, ideal para primavera/verano.",
+    "detalle": "Tela fresca de caída ligera con estampa floral. Pensado para días cálidos, salidas casuales o eventos de día.",
+    "price": 32000,
+    "stock": 12,
+    "size": ["S", "M", "L"],
+    "color": "Multicolor",
+    "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Buzo oversize gris",
+    "category": "Buzos",
+    "description": "Buzo oversize de algodón frizado con capucha.",
+    "detalle": "Interior frizado, capucha cómoda y calce amplio. Una prenda abrigada y relajada para outfits urbanos.",
+    "price": 26000,
+    "stock": 18,
+    "size": ["M", "L", "XL"],
+    "color": "Gris",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Camisa blanca formal",
+    "category": "Camisas",
+    "description": "Camisa blanca de manga larga, ideal para oficina o eventos.",
+    "detalle": "Tela liviana con cuello clásico y puños abotonados. Funciona tanto para looks formales como combinaciones más relajadas.",
+    "price": 24000,
+    "stock": 20,
+    "size": ["S", "M", "L", "XL"],
+    "color": "Blanco",
+    "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Zapatillas urbanas",
+    "category": "Calzado",
+    "description": "Zapatillas cómodas para uso urbano.",
+    "detalle": "Modelo versátil con suela confortable y diseño limpio. Recomendadas para caminar, salir o completar un look casual.",
+    "price": 52000,
+    "stock": 10,
+    "size": ["36", "37", "38", "39", "40", "41", "42"],
+    "color": "Blanco",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Pollera midi negra",
+    "category": "Polleras",
+    "description": "Pollera midi lisa, elegante y cómoda.",
+    "detalle": "Largo midi con diseño liso y fácil de combinar. Aporta movimiento y una estética elegante sin perder comodidad.",
+    "price": 22000,
+    "stock": 14,
+    "size": ["S", "M", "L"],
+    "color": "Negro",
+    "image": "https://acdn-us.mitiendanube.com/stores/001/652/261/products/img_00531-f0d181840b0b259d4e16770772882265-1024-1024.webp?_gl=1*1rghwrj*_ga*MTAwNDU0OTQyMy4xNzc5MDU5NDQ1*_ga_LVZQGXY6B8*czE3NzkwNTk0NDQkbzEkZzAkdDE3NzkwNTk0NDQkajYwJGwwJGgw"
+  },
+  {
+    "id": 9,
+    "name": "Short de jean",
+    "category": "Shorts",
+    "description": "Short de jean celeste con bolsillos delanteros y traseros.",
+    "detalle": "Denim celeste con terminación casual y bolsillos funcionales. Ideal para verano y combinaciones descontracturadas.",
+    "price": 19000,
+    "stock": 16,
+    "size": ["36", "38", "40", "42"],
+    "color": "Celeste",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Saco beige",
+    "category": "Abrigos",
+    "description": "Saco largo color beige, ideal para media estación.",
+    "detalle": "Abrigo liviano de corte largo en tono beige. Perfecto para media estación y para elevar conjuntos simples.",
+    "price": 58000,
+    "stock": 6,
+    "size": ["S", "M", "L"],
+    "color": "Beige",
+    "image": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&auto=format&fit=crop&q=80"
+  }
+]

@@ -1,0 +1,19 @@
+.footer {
+  margin-top: auto;
+  background: #2f2118;
+  color: #f8efe8;
+}
+
+.container {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.copy {
+  margin-top: 0.35rem;
+  color: #d8c8bb;
+  font-size: 0.95rem;
+}
